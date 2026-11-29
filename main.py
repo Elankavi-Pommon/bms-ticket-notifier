@@ -580,6 +580,12 @@ def main():
 
     print(f"  🎬 {movie_info['name']}  {movie_info['language']}")
 
+    
+    print(f"  Raw showtimes parsed: {len(all_shows)}")
+    print("  Venues returned by BookMyShow:")
+    for venue in sorted({s.venue_name for s in all_shows}):
+        print(f"    - {venue}")
+        
     # Apply filters
     filtered = filter_shows(
         all_shows,
