@@ -9,8 +9,8 @@ The checker can run in either of these ways:
 
 -   **GitHub Actions:** scheduled workflow, with configuration stored in
     GitHub Secrets and Variables.
--   **Windows PC:** run manually or automatically every 30 minutes using
-    Windows Task Scheduler.
+-   **Windows PC:** run manually or automatically every 10 minutes using
+    Windows Task Scheduler (the local setup documented below).
 
 > **Important:** A scheduled local task only runs while the PC is
 > powered on, awake, connected to the internet, and (with the
@@ -478,10 +478,16 @@ Windows user.
 2.  Begin the task: **On a schedule**.
 3.  Select **Daily**.
 4.  Set the start date and a suitable start time.
-5.  Enable **Repeat task every:** `30 minutes`.
-6.  Set **for a duration of:** `Indefinitely`.
+5.  Enable **Repeat task every:** `10 minutes`.
+6.  Set **for a duration of:** `1 day` (or the equivalent one-day duration
+    offered by your Windows version).
 7.  Ensure **Enabled** is checked.
 8.  Click **OK**.
+
+> **Scheduling note:** The working local configuration uses a daily trigger
+> starting at 7:00 PM, repeating every 10 minutes with a one-day repetition
+> duration. The exact start time is user-configurable. Keep the PC powered on,
+> awake, online, and logged in. GitHub Actions has its own separate schedule.
 
 ### Actions tab
 
@@ -548,6 +554,126 @@ You can also inspect the latest log entries:
 Get-Content .\logs\bms-checker.log -Tail 30
 ```
 
+### Verify the repeating trigger
+
+Inspect the saved trigger interval and duration:
+
+``` powershell
+$task = Get-ScheduledTask -TaskName "BMS Ticket Notifier"
+$task.Triggers.Repetition | Format-List Interval, Duration, StopAtDurationEnd
+
+Get-ScheduledTaskInfo -TaskName "BMS Ticket Notifier" |
+    Format-List LastRunTime, LastTaskResult, NextRunTime
+```
+
+For the documented 10-minute setup, expect `Interval` to be `PT10M` and
+`Duration` to be `P1D`. `P1D` means one day. The next run time should
+advance by roughly 10 minutes after each successful scheduled execution.
+A manually started run updates `LastRunTime`, so compare the next run
+against the scheduler's displayed `NextRunTime` rather than assuming a
+manual run resets the repeating schedule.
+
+### If the GUI shows 10 minutes but automatic runs are skipped
+
+In one troubleshooting session, Task Scheduler reported a 10-minute
+interval (`PT10M`) but the repetition duration was empty. The task did not
+launch at the expected intervals. Explicitly setting the repetition
+duration to one day (`P1D`) in the task XML, then re-registering the task,
+was followed by successful automatic launches every 10 minutes. This is
+a documented workaround for that observed setup, not proof that an empty
+duration is always the cause of missed runs on every Windows system.
+
+1. Export the existing task before changing it:
+
+   ``` powershell
+   Export-ScheduledTask -TaskName "BMS Ticket Notifier" |
+       Out-File "$env:TEMP\BMS-Ticket-Notifier.xml" -Encoding utf8
+   ```
+
+2. Open the exported XML and inspect the `<Repetition>` section. If it
+   contains an interval but no duration, for example:
+
+   ``` xml
+   <Repetition>
+     <Interval>PT10M</Interval>
+   </Repetition>
+   ```
+
+   add a one-day duration. The following PowerShell uses a namespace-aware
+   XML lookup, because Task Scheduler XML uses a default namespace:
+
+   ``` powershell
+   $xmlPath = "$env:TEMP\BMS-Ticket-Notifier.xml"
+   [xml]$xml = Get-Content $xmlPath
+
+   $ns = New-Object System.Xml.XmlNamespaceManager($xml.NameTable)
+   $ns.AddNamespace("t", "http://schemas.microsoft.com/windows/2004/02/mit/task")
+   $repetition = $xml.SelectSingleNode("//t:Repetition", $ns)
+
+   if ($null -eq $repetition) {
+       throw "No Repetition element found. Do not register this XML until inspected."
+   }
+
+   if ($null -eq $repetition.SelectSingleNode("t:Duration", $ns)) {
+       $duration = $xml.CreateElement("Duration", $ns.LookupNamespace("t"))
+       $duration.InnerText = "P1D"
+       $repetition.AppendChild($duration) | Out-Null
+   }
+
+   $xml.Save($xmlPath)
+   ```
+
+   The resulting section should contain both `<Interval>PT10M</Interval>`
+   and `<Duration>P1D</Duration>`. If the interval or trigger is different,
+   stop and inspect the XML rather than blindly applying this example.
+
+3. Re-register the updated task (this replaces the existing task definition):
+
+   ``` powershell
+   Register-ScheduledTask `
+       -TaskName "BMS Ticket Notifier" `
+       -Xml (Get-Content "$env:TEMP\BMS-Ticket-Notifier.xml" -Raw) `
+       -Force
+   ```
+
+4. Verify the live task immediately:
+
+   ``` powershell
+   $task = Get-ScheduledTask -TaskName "BMS Ticket Notifier"
+   $task.Triggers.Repetition | Format-List Interval, Duration, StopAtDurationEnd
+
+   Get-ScheduledTaskInfo -TaskName "BMS Ticket Notifier" |
+       Format-List LastRunTime, LastTaskResult, NextRunTime
+   ```
+
+   Confirm `PT10M` and `P1D`, then check that `NextRunTime` is in the
+   expected upcoming window. If it points to the next day's start time,
+   inspect the trigger's `StartBoundary` and current time before changing
+   anything else. A manual **Run** from Task Scheduler can be used as a
+   temporary check, but it does not prove the repeating trigger works.
+
+5. Keep a private backup of the final task XML if you want to restore this
+   machine-specific task later. The XML can contain local paths and account
+   information, so do not commit it to a public repository.
+
+### Inspect Task Scheduler event history
+
+If the task still does not launch, check whether Windows recorded an
+automatic start or failure. In Event Viewer, open
+**Applications and Services Logs → Microsoft → Windows → TaskScheduler →
+Operational** and filter for the task name. Or use PowerShell:
+
+``` powershell
+Get-WinEvent -LogName "Microsoft-Windows-TaskScheduler/Operational" -MaxEvents 100 |
+    Where-Object { $_.Message -like "*BMS Ticket Notifier*" } |
+    Select-Object TimeCreated, Id, Message | Format-List
+```
+
+Common event IDs include 100 (task started), 200 (action started),
+201 (action completed), and 102 (task completed). A result code of `0`
+means the action completed successfully; it does not confirm that a
+matching showtime was found or that an email was sent.
+
 To check the log file's last update time:
 
 ``` powershell
@@ -604,6 +730,12 @@ Get-Item .\logs\bms-checker.log |
                                       returned venue names, theatre
                                       filter, date filter, and time
                                       filter in the log.
+
+  Task does not repeat every 10 min   Inspect `Interval` and `Duration`
+                                      with `Get-ScheduledTask`. If the
+                                      interval is `PT10M` but duration is
+                                      empty and runs are skipped, follow
+                                      the XML workaround above.
 
   Task does not run while away        The PC may be off, asleep,
                                       disconnected, or the user may be
