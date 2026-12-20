@@ -1,269 +1,173 @@
 {
   "shows": {
-    "ACVM|58536|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Villivakkam",
-      "time": "12:40 PM",
-      "date": "20261217",
+    "AGSM|59356|20261221|DIAMOND 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "01:05 PM",
+      "date": "20261221",
       "cat": "DIAMOND 3D",
       "price": "240.00",
-      "status": "0"
+      "status": "2"
     },
-    "ACVM|58536|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Villivakkam",
-      "time": "12:40 PM",
-      "date": "20261217",
+    "AGSM|59356|20261221|PEARL 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "01:05 PM",
+      "date": "20261221",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "ACVM|58537|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Villivakkam",
-      "time": "04:00 PM",
-      "date": "20261217",
+    "AGSM|59357|20261221|DIAMOND 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "04:10 PM",
+      "date": "20261221",
       "cat": "DIAMOND 3D",
       "price": "240.00",
-      "status": "0"
+      "status": "2"
     },
-    "ACVM|58537|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Villivakkam",
-      "time": "04:00 PM",
-      "date": "20261217",
+    "AGSM|59357|20261221|PEARL 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "04:10 PM",
+      "date": "20261221",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "ACVM|58538|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Villivakkam",
-      "time": "07:20 PM",
-      "date": "20261217",
+    "AGSM|59358|20261221|DIAMOND 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "07:15 PM",
+      "date": "20261221",
       "cat": "DIAMOND 3D",
       "price": "240.00",
-      "status": "0"
+      "status": "2"
     },
-    "ACVM|58538|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Villivakkam",
-      "time": "07:20 PM",
-      "date": "20261217",
+    "AGSM|59358|20261221|PEARL 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "07:15 PM",
+      "date": "20261221",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "ACVM|58539|20261217|DIAMOND 3D": {
+    "AGSM|59359|20261221|DIAMOND 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "10:25 PM",
+      "date": "20261221",
+      "cat": "DIAMOND 3D",
+      "price": "240.00",
+      "status": "3"
+    },
+    "AGSM|59359|20261221|PEARL 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "10:25 PM",
+      "date": "20261221",
+      "cat": "PEARL 3D",
+      "price": "90.00",
+      "status": "0"
+    },
+    "ACON|49408|20261221|DIAMOND 3D": {
+      "venue": "AGS Cinemas OMR: Navlur",
+      "time": "01:50 PM",
+      "date": "20261221",
+      "cat": "DIAMOND 3D",
+      "price": "240.00",
+      "status": "3"
+    },
+    "ACON|49408|20261221|PEARL 3D": {
+      "venue": "AGS Cinemas OMR: Navlur",
+      "time": "01:50 PM",
+      "date": "20261221",
+      "cat": "PEARL 3D",
+      "price": "90.00",
+      "status": "0"
+    },
+    "ACON|49410|20261221|DIAMOND 3D": {
+      "venue": "AGS Cinemas OMR: Navlur",
+      "time": "08:10 PM",
+      "date": "20261221",
+      "cat": "DIAMOND 3D",
+      "price": "240.00",
+      "status": "3"
+    },
+    "ACON|49410|20261221|PEARL 3D": {
+      "venue": "AGS Cinemas OMR: Navlur",
+      "time": "08:10 PM",
+      "date": "20261221",
+      "cat": "PEARL 3D",
+      "price": "90.00",
+      "status": "0"
+    },
+    "ACVM|59076|20261221|DIAMOND 3D": {
+      "venue": "AGS Cinemas: Villivakkam",
+      "time": "01:10 PM",
+      "date": "20261221",
+      "cat": "DIAMOND 3D",
+      "price": "240.00",
+      "status": "3"
+    },
+    "ACVM|59076|20261221|PEARL 3D": {
+      "venue": "AGS Cinemas: Villivakkam",
+      "time": "01:10 PM",
+      "date": "20261221",
+      "cat": "PEARL 3D",
+      "price": "90.00",
+      "status": "0"
+    },
+    "ACVM|59077|20261221|DIAMOND 3D": {
+      "venue": "AGS Cinemas: Villivakkam",
+      "time": "04:20 PM",
+      "date": "20261221",
+      "cat": "DIAMOND 3D",
+      "price": "240.00",
+      "status": "3"
+    },
+    "ACVM|59077|20261221|PEARL 3D": {
+      "venue": "AGS Cinemas: Villivakkam",
+      "time": "04:20 PM",
+      "date": "20261221",
+      "cat": "PEARL 3D",
+      "price": "90.00",
+      "status": "0"
+    },
+    "ACVM|59078|20261221|DIAMOND 3D": {
+      "venue": "AGS Cinemas: Villivakkam",
+      "time": "07:30 PM",
+      "date": "20261221",
+      "cat": "DIAMOND 3D",
+      "price": "240.00",
+      "status": "3"
+    },
+    "ACVM|59078|20261221|PEARL 3D": {
+      "venue": "AGS Cinemas: Villivakkam",
+      "time": "07:30 PM",
+      "date": "20261221",
+      "cat": "PEARL 3D",
+      "price": "90.00",
+      "status": "0"
+    },
+    "ACVM|59079|20261221|DIAMOND 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "10:40 PM",
-      "date": "20261217",
+      "date": "20261221",
       "cat": "DIAMOND 3D",
       "price": "240.00",
-      "status": "0"
+      "status": "3"
     },
-    "ACVM|58539|20261217|PEARL 3D": {
+    "ACVM|59079|20261221|PEARL 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "10:40 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "AGSM|58799|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "12:10 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "AGSM|58799|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "12:10 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "AGSM|59017|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "12:40 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "AGSM|59017|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "12:40 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "AGSM|58800|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "03:15 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "AGSM|58800|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "03:15 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "AGSM|59018|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "03:45 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "AGSM|59018|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "03:45 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "AGSM|58801|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "06:20 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "AGSM|58801|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "06:20 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "AGSM|59019|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "06:50 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "AGSM|59019|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "06:50 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "AGSM|58802|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "09:30 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "AGSM|58802|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "09:30 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "AGSM|59020|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "10:00 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "AGSM|59020|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "10:00 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "ACON|49038|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "12:20 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "ACON|49038|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "12:20 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "ACON|49077|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "03:35 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "ACON|49077|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "03:35 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "ACON|49078|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "06:50 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "ACON|49078|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "06:50 PM",
-      "date": "20261217",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "ACON|49079|20261217|DIAMOND 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "10:05 PM",
-      "date": "20261217",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "0"
-    },
-    "ACON|49079|20261217|PEARL 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "10:05 PM",
-      "date": "20261217",
+      "date": "20261221",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     }
   },
   "dates": {
-    "20261217": "BOOKABLE",
-    "20261218": "AVAILABLE",
-    "20261219": "AVAILABLE",
-    "20261220": "AVAILABLE",
-    "20261221": "NOT_OPEN",
-    "20261222": "NOT_OPEN",
-    "20261223": "NOT_OPEN"
+    "20261221": "BOOKABLE",
+    "20261222": "AVAILABLE",
+    "20261223": "AVAILABLE",
+    "20261224": "NOT_OPEN",
+    "20261225": "NOT_OPEN",
+    "20261226": "NOT_OPEN",
+    "20261227": "NOT_OPEN"
   }
 }
