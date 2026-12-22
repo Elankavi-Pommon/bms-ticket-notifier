@@ -1,173 +1,173 @@
 {
   "shows": {
-    "AGSM|59356|20261221|DIAMOND 3D": {
+    "AGSM|59360|20261222|DIAMOND 3D": {
       "venue": "AGS Cinemas: Maduravoyal",
       "time": "01:05 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "DIAMOND 3D",
       "price": "240.00",
-      "status": "2"
+      "status": "3"
     },
-    "AGSM|59356|20261221|PEARL 3D": {
+    "AGSM|59360|20261222|PEARL 3D": {
       "venue": "AGS Cinemas: Maduravoyal",
       "time": "01:05 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "AGSM|59357|20261221|DIAMOND 3D": {
+    "AGSM|59361|20261222|DIAMOND 3D": {
       "venue": "AGS Cinemas: Maduravoyal",
       "time": "04:10 PM",
-      "date": "20261221",
+      "date": "20261222",
+      "cat": "DIAMOND 3D",
+      "price": "240.00",
+      "status": "3"
+    },
+    "AGSM|59361|20261222|PEARL 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "04:10 PM",
+      "date": "20261222",
+      "cat": "PEARL 3D",
+      "price": "90.00",
+      "status": "0"
+    },
+    "AGSM|59362|20261222|DIAMOND 3D": {
+      "venue": "AGS Cinemas: Maduravoyal",
+      "time": "07:15 PM",
+      "date": "20261222",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "2"
     },
-    "AGSM|59357|20261221|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "04:10 PM",
-      "date": "20261221",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "AGSM|59358|20261221|DIAMOND 3D": {
+    "AGSM|59362|20261222|PEARL 3D": {
       "venue": "AGS Cinemas: Maduravoyal",
       "time": "07:15 PM",
-      "date": "20261221",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "2"
-    },
-    "AGSM|59358|20261221|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "07:15 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "AGSM|59359|20261221|DIAMOND 3D": {
+    "AGSM|59363|20261222|DIAMOND 3D": {
       "venue": "AGS Cinemas: Maduravoyal",
       "time": "10:25 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "3"
     },
-    "AGSM|59359|20261221|PEARL 3D": {
+    "AGSM|59363|20261222|PEARL 3D": {
       "venue": "AGS Cinemas: Maduravoyal",
       "time": "10:25 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "ACON|49408|20261221|DIAMOND 3D": {
+    "ACON|49424|20261222|DIAMOND 3D": {
       "venue": "AGS Cinemas OMR: Navlur",
       "time": "01:50 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "3"
     },
-    "ACON|49408|20261221|PEARL 3D": {
+    "ACON|49424|20261222|PEARL 3D": {
       "venue": "AGS Cinemas OMR: Navlur",
       "time": "01:50 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "ACON|49410|20261221|DIAMOND 3D": {
+    "ACON|49426|20261222|DIAMOND 3D": {
       "venue": "AGS Cinemas OMR: Navlur",
       "time": "08:10 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "3"
     },
-    "ACON|49410|20261221|PEARL 3D": {
+    "ACON|49426|20261222|PEARL 3D": {
       "venue": "AGS Cinemas OMR: Navlur",
       "time": "08:10 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "ACVM|59076|20261221|DIAMOND 3D": {
+    "ACVM|59103|20261222|DIAMOND 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "01:10 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "3"
     },
-    "ACVM|59076|20261221|PEARL 3D": {
+    "ACVM|59103|20261222|PEARL 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "01:10 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "ACVM|59077|20261221|DIAMOND 3D": {
+    "ACVM|59104|20261222|DIAMOND 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "04:20 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "3"
     },
-    "ACVM|59077|20261221|PEARL 3D": {
+    "ACVM|59104|20261222|PEARL 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "04:20 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "ACVM|59078|20261221|DIAMOND 3D": {
+    "ACVM|59105|20261222|DIAMOND 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "07:30 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "3"
     },
-    "ACVM|59078|20261221|PEARL 3D": {
+    "ACVM|59105|20261222|PEARL 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "07:30 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     },
-    "ACVM|59079|20261221|DIAMOND 3D": {
+    "ACVM|59106|20261222|DIAMOND 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "10:40 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "3"
     },
-    "ACVM|59079|20261221|PEARL 3D": {
+    "ACVM|59106|20261222|PEARL 3D": {
       "venue": "AGS Cinemas: Villivakkam",
       "time": "10:40 PM",
-      "date": "20261221",
+      "date": "20261222",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     }
   },
   "dates": {
-    "20261221": "BOOKABLE",
-    "20261222": "AVAILABLE",
+    "20261222": "BOOKABLE",
     "20261223": "AVAILABLE",
     "20261224": "NOT_OPEN",
     "20261225": "NOT_OPEN",
     "20261226": "NOT_OPEN",
-    "20261227": "NOT_OPEN"
+    "20261227": "NOT_OPEN",
+    "20261228": "NOT_OPEN"
   }
 }
