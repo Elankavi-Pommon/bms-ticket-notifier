@@ -1,93 +1,45 @@
 {
   "shows": {
-    "AGSM|59476|20261225|DIAMOND 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "12:40 PM",
-      "date": "20261225",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "2"
-    },
-    "AGSM|59476|20261225|PEARL 3D": {
-      "venue": "AGS Cinemas: Maduravoyal",
-      "time": "12:40 PM",
-      "date": "20261225",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "3"
-    },
-    "AGSM|59477|20261225|DIAMOND 3D": {
+    "AGSM|59479|20261226|DIAMOND 3D": {
       "venue": "AGS Cinemas: Maduravoyal",
       "time": "07:25 PM",
-      "date": "20261225",
+      "date": "20261226",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "2"
     },
-    "AGSM|59477|20261225|PEARL 3D": {
+    "AGSM|59479|20261226|PEARL 3D": {
       "venue": "AGS Cinemas: Maduravoyal",
       "time": "07:25 PM",
-      "date": "20261225",
+      "date": "20261226",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "3"
     },
-    "ACON|49516|20261225|DIAMOND 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "10:20 AM",
-      "date": "20261225",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "2"
-    },
-    "ACON|49516|20261225|PEARL 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "10:20 AM",
-      "date": "20261225",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "ACON|49517|20261225|DIAMOND 3D": {
+    "ACON|49533|20261226|DIAMOND 3D": {
       "venue": "AGS Cinemas OMR: Navlur",
       "time": "04:35 PM",
-      "date": "20261225",
-      "cat": "DIAMOND 3D",
-      "price": "240.00",
-      "status": "2"
-    },
-    "ACON|49517|20261225|PEARL 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "04:35 PM",
-      "date": "20261225",
-      "cat": "PEARL 3D",
-      "price": "90.00",
-      "status": "0"
-    },
-    "ACON|49518|20261225|DIAMOND 3D": {
-      "venue": "AGS Cinemas OMR: Navlur",
-      "time": "11:35 PM",
-      "date": "20261225",
+      "date": "20261226",
       "cat": "DIAMOND 3D",
       "price": "240.00",
       "status": "3"
     },
-    "ACON|49518|20261225|PEARL 3D": {
+    "ACON|49533|20261226|PEARL 3D": {
       "venue": "AGS Cinemas OMR: Navlur",
-      "time": "11:35 PM",
-      "date": "20261225",
+      "time": "04:35 PM",
+      "date": "20261226",
       "cat": "PEARL 3D",
       "price": "90.00",
       "status": "0"
     }
   },
   "dates": {
-    "20261225": "BOOKABLE",
-    "20261226": "AVAILABLE",
+    "20261226": "BOOKABLE",
     "20261227": "AVAILABLE",
     "20261228": "AVAILABLE",
     "20261229": "AVAILABLE",
     "20261230": "AVAILABLE",
-    "20261231": "NOT_OPEN"
+    "20261231": "AVAILABLE",
+    "20270101": "NOT_OPEN"
   }
 }
